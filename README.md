@@ -14,3 +14,6 @@ Minimum Android: 8.0 (API 26). Build requires JDK 17 and Android SDK 35.
 - Compatibility notes for X-Ray, mob highlighting, coordinates, FPS and HUD.
 
 This is a companion launcher, not a modified Minecraft APK. It does not inject into the game or claim unsupported features.
+
+
+Build workflow uses current Android SDK packages (`platform-tools`, Android 35 platform and build-tools 35.0.0).
