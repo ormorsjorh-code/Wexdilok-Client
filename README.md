@@ -15,5 +15,8 @@ Minimum Android: 8.0 (API 26). Build requires JDK 17 and Android SDK 35.
 
 This is a companion launcher, not a modified Minecraft APK. It does not inject into the game or claim unsupported features.
 
+## Xelo source integration
+The owner supplied an Xelo Client source archive for a possible GPL-3.0-compliant rebrand. That archive has not yet been imported into this repository; its upstream submodules and native dependencies need separate review before integration or an APK build.
+
 
 Build workflow uses current Android SDK packages (`platform-tools`, Android 35 platform and build-tools 35.0.0).
